@@ -8,6 +8,7 @@ dependencies = [
     "ipykernel>=7.3.0",
     "matplotlib>=3.11.1",
     "missingno>=0.5.2",
+    "openpyxl>=3.1.5",
     "pyarrow>=26.0.1",
     "seaborn>=0.13.2",
 ]
